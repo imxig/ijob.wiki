@@ -1,7 +1,6 @@
 参考官方文档，写个简单示例
 
 泛化引用：http://dubbo.apache.org/zh-cn/docs/user/demos/generic-reference.html
-
 泛化实现：http://dubbo.apache.org/zh-cn/docs/user/demos/generic-service.html
 
 ```
